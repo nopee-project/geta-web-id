@@ -181,7 +181,7 @@ on interactive elements.
 
 - **Do** keep general services as the focus; parking is one equal service.
 - **Do** use token references (`{colors.primary}`) in component definitions.
-- **Do** show the Circuit G logo on white plate when on navy.
+- **Do** use the dark-background Circuit G logo variant (white/teal, transparent) on navy — never a white plate/box behind the logo. Header logo large, ~76px tall, cropped tight.
 - **Don't** introduce colors outside this palette — extend the palette first.
 - **Don't** use accent cyan for body text on white (contrast).
 - **Don't** use stock imagery with non-local/non-Asian people; crystal-ice
